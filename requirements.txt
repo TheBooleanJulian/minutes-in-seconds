@@ -1,27 +1,27 @@
 # Minutes in Seconds — Python dependencies
 
 # Web framework
-fastapi>=0.115.0
-uvicorn[standard]>=0.30.0
-python-multipart>=0.0.9
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
 
 # Transcription
-openai-whisper>=20231117
+openai-whisper==20250625
 
 # Speaker diarization (optional — needs HF_TOKEN)
-pyannote.audio>=3.1.0
+pyannote.audio==4.2.0
 
 # Audio processing
-pydub>=0.25.1
-soundfile>=0.12.1
-noisereduce>=3.0.0
+pydub==0.25.1
+soundfile==0.14.0
+noisereduce==3.0.3
 
 # Document export
-python-docx>=1.1.0
-reportlab>=4.0.0
+python-docx==1.2.0
+reportlab==5.1.3
 
 # AI cleanup (optional — needs ANTHROPIC_API_KEY)
-anthropic>=0.40.0
+anthropic==2.17.0
 
 # Utilities
-tqdm>=4.66.0
+tqdm==4.70.1
