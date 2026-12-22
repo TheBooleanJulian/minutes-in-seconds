@@ -49,7 +49,9 @@ Minutes in Seconds turns an audio or video recording into a clean, speaker-label
 
 ## Screenshots
 
-_Screenshots coming soon._ The app is a single-page browser UI (`static/index.html`) with an upload form and a live progress log.
+![Upload page with the drop area and transcription settings](docs/screenshots/upload.png)
+
+The app is a single-page browser UI (`static/index.html`) with an upload form and a live progress log.
 
 ## Architecture
 
